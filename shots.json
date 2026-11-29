@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-countries.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "2-country.jpg",
+    "path": "#/country/japan",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "3-compare.jpg",
+    "path": "#/compare/china/usa",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "4-quiz-phone.jpg",
+    "path": "#/quiz",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]
